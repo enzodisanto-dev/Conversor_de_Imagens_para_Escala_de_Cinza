@@ -1,8 +1,6 @@
-# Conversor de Imagens para Escala de Cinza em C
+# Editor de Imagens em C
 
-Um projeto desenvolvido em **C puro** para carregar imagens em formatos populares (como **PNG, JPEG, BMP**) e convertê-las para **escala de cinza** utilizando a fórmula de luminosidade padrão internacional.
-
-Este projeto utiliza alocação dinâmica de memória, manipulação direta de ponteiros e buffers binários em C, aliado às bibliotecas `stb_image` e `stb_image_write`.
+Um projeto desenvolvido em **C puro** para carregar imagens em formatos populares (como **PNG, JPEG, BMP**) e convertê-las para **escala de cinza** utilizando a fórmula de luminosidade padrão internacional, **invertê-la horizontalmente** ou **verticalmente**.
 
 ---
 
@@ -22,6 +20,8 @@ Para transformar uma imagem $RGB$ colorida em escala de cinza preservando a perc
 $$Y' = 0.299 \times R + 0.587 \times G + 0.114 \times B$$
 
 Como a visão humana possui maior sensibilidade aos comprimentos de onda da cor verde, o canal $G$ recebe um peso superior (~58.7%), enquanto o azul recebe o menor peso (~11.4%).
+
+Já o processo de inversão, utiliza estruturas de iteração para que a imagem seja invertida da direita para a esquerda (horizontal) ou de cima para baixo (vertical).
 
 ---
 
