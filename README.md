@@ -1,4 +1,4 @@
-# Image Grayscale Converter in C
+# Conversor de Imagens para Escala de Cinza em C
 
 Um projeto desenvolvido em **C puro** para carregar imagens em formatos populares (como **PNG, JPEG, BMP**) e convertê-las para **escala de cinza** utilizando a fórmula de luminosidade padrão internacional.
 
